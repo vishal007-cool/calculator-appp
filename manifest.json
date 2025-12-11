@@ -1,0 +1,22 @@
+{
+  "name": "Calculator App",
+  "short_name": "Calculator",
+  "description": "A simple and fast calculator built with Vite + React.",
+  "start_url": "/calculator-appp/",
+  "scope": "/calculator-appp/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
